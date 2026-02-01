@@ -1,0 +1,319 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+.header {
+  background: #ff7f7f;
+  padding: 16px 0;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  align-items: center;
+  gap: 40px; 
+  padding: 0 30px;
+  position: relative;
+  
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  letter-spacing: 2px;
+  padding: 6px 10px; 
+  transition: color 0.3s;
+  font-weight: 900;
+}
+
+.nav a:hover {
+  color: #fff;
+}
+
+.menu-icon {
+  position: absolute; 
+  right: 30px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+
+.hero {
+  display: flex;
+  min-height: calc(100vh - 70px);
+}
+
+.hero-left {
+  flex: 1;
+  background: linear-gradient(to right, #fff2b3, #ffd6d6);
+  padding: 80px;
+}
+
+.hero-left h1 {
+  font-size: 52px;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.hero-left p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 40px;
+  max-width: 520px;
+
+  
+}
+
+.hero-left button {
+  background: #ff6f6f;
+  border: none;
+  color: #fff;
+  padding: 14px 40px;
+  font-size: 14px;
+  cursor: pointer;
+
+   font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.hero-right {
+  flex: 1;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/*  My Gallery Section */
+.gallery-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px;
+  background: linear-gradient(to right, #fff2b3, hsl(315, 100%, 92%));
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns: repeat(2, 260px);
+  grid-template-rows: repeat(2, 260px);
+  gap: 20px;
+}
+
+.gallery-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-images img:nth-child(2) {
+  grid-row: span 2;
+  height: 540px;
+}
+
+.gallery-content {
+  background: #ff7f7f;
+  padding: 50px 60px;
+  max-width: 600px;
+  margin-right:200px;
+
+}
+
+.gallery-content span {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+
+
+.gallery-content h2 {
+  /* margin: 20px 0 30px; */
+  font-size: 48px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.gallery-content a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+}
+
+
+
+@media (max-width: 768px) {
+  .gallery-content {
+    margin-right: 0;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+
+
+.arrow {
+  display: inline-block;
+  font-weight: 900;
+  transform: scale(1.4);
+  text-shadow:
+    1px 0 currentColor,
+    -1px 0 currentColor,
+    0 1px currentColor,
+    0 -1px currentColor,
+    1px 1px currentColor,
+    -1px -1px currentColor;
+    margin-left: 10px;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-left {
+    padding: 60px 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 42px;
+  }
+
+  .hero-right {
+    height: 400px;
+  }
+
+  .gallery-section {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .gallery-content {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .menu-icon {
+    right: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav {
+    gap: 15px;
+  }
+
+  .hero-left {
+    padding: 40px 20px;
+  }
+
+  .hero-left h1 {
+    font-size: 32px;
+  }
+
+  .hero-left p {
+    font-size: 14px;
+  }
+
+  .gallery-section {
+    padding: 40px 20px;
+  }
+
+  .gallery-images {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-images img,
+  .gallery-images img:nth-child(2) {
+    height: 220px;
+    grid-row: auto;
+  }
+
+  .gallery-content h2 {
+    font-size: 32px;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* My Meanu bar code */
+
+#menu-toggle {
+  display: none;
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+/* Media for small screen */
+
+
+@media (max-width: 768px) {
+
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #ff7f7f;
+    flex-direction: column;
+    width: 220px;
+    padding: 20px;
+    gap: 15px;
+    z-index: 999;
+  }
+
+/*  My Toggle at small screen */
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+ 
+  .menu-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
